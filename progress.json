@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:59:03.800Z",
+  "generated_at": "2026-12-17T00:36:52.443Z",
   "items": {
     "problem:5": {
       "kind": "problem",
@@ -11,6 +11,19 @@
       "path": "problems/0005-scalar-multiplication-of-a-matrix",
       "first_solved_at": "2026-12-15T13:59:01.594Z",
       "last_pushed_at": "2026-12-15T13:59:01.594Z",
+      "language": "python",
+      "lines": 7
+    },
+    "problem:14": {
+      "kind": "problem",
+      "id": "14",
+      "title": "Linear Regression Using Normal Equation",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/14",
+      "path": "problems/0014-linear-regression-using-normal-equation",
+      "first_solved_at": "2026-12-17T00:36:51.504Z",
+      "last_pushed_at": "2026-12-17T00:36:51.504Z",
       "language": "python",
       "lines": 7
     }
